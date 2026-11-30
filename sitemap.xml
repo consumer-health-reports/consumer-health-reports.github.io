@@ -389,4 +389,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 45: Claritox Pro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/claritox-review/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
