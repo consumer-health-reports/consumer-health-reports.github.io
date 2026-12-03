@@ -3,7 +3,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://consumer-health-reports.github.io/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -394,6 +394,14 @@
   <url>
     <loc>https://consumer-health-reports.github.io/claritox-review/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 46: Phytomem One -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/phytomem-one-review/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
