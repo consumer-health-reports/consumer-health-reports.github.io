@@ -319,7 +319,7 @@
       font-size: 1rem;
       padding: 14px 32px;
       border-radius: 50px;
-      background: var(--cta-green);
+      background: var(--cta-bg);
       color: #fff;
       text-decoration: none;
       transition: all 0.2s;
@@ -327,7 +327,7 @@
       box-shadow: var(--shadow-md);
     }
     .cta-inline:hover {
-      background: var(--cta-green-hover);
+      background: var(--cta-hover);
       color: #fff;
       transform: translateY(-1px);
       box-shadow: var(--shadow-lg);
@@ -343,6 +343,13 @@
       margin-bottom: 12px;
       font-weight: 600;
       color: var(--text-dark);
+    }
+    .cta-microcopy {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-light-muted);
+      margin-top: 8px;
+      font-weight: 500;
     }
     /* Warning / Scam Alert */
     .warning-box {
@@ -469,7 +476,7 @@
       font-weight: 700;
       padding: 10px 24px;
       border-radius: 50px;
-      background: var(--cta-green);
+      background: var(--cta-bg);
       color: #fff;
       text-decoration: none;
       font-size: 0.9rem;
@@ -477,7 +484,7 @@
       margin-top: 8px;
     }
     .package-card .package-cta:hover {
-      background: var(--cta-green-hover);
+      background: var(--cta-hover);
       color: #fff;
     }
     .package-img {
@@ -742,7 +749,7 @@
             "name": "Where is Buzz Balance made?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Buzz Balance is positioned as doctor formulated, non-GMO, GMP certified, and made with a 100% natural formula; check the bottle label upon delivery for full manufacturing and lot details."
+              "text": "Buzz Balance is positioned as doctor formulated, non-GMO, GMP certified, and a 100% natural formula; check the bottle label upon delivery for full manufacturing and lot details."
             }
           }
         ]
@@ -763,7 +770,7 @@
         <span class="review-badge">2026 Audit</span>
       </div>
       <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="header-cta" rel="nofollow sponsored noopener">
-        Official Price <i class="fa-solid fa-tag ms-1"></i>
+        Check Packages <i class="fa-solid fa-arrow-right ms-1"></i>
       </a>
     </div>
   </header>
@@ -783,7 +790,7 @@
         Buzz Balance Review (2026): Does This Once-Daily Formula Really Support Auditory Balance?
       </h1>
       <p class="lead-subtitle" style="font-size:1.15rem;color:var(--text-muted);margin-top:10px;">
-        A 90-day routine log, ingredient check, and BuyGoods guarantee review before you decide on Buzz Balance.
+        A 90-day once-daily routine log, ingredient audit, and BuyGoods guarantee check — built to help you decide if Buzz Balance fits your daily wellness habits.
       </p>
 
       <!-- Above-the-Fold Hero Product Showcase -->
@@ -792,7 +799,7 @@
           <img src="kit-6.webp" alt="Buzz Balance once-daily auditory wellness supplement bottles" width="320" height="220" loading="eager" fetchpriority="high" class="hero-product-img">
         </a>
         <p class="hero-product-caption">
-          Buzz Balance Once-Daily Formula &bull; Magnesium Glycinate, 95% Curcuminoids, CoQ10 &amp; ALA &bull; 60-Day Guarantee
+          Buzz Balance Once-Daily Formula &bull; Magnesium Glycinate, 95% Curcuminoids, CoQ10 &amp; ALA &bull; 60-Day Satisfaction Guarantee
         </p>
       </div>
 
@@ -803,15 +810,16 @@
             <i class="fa-solid fa-award me-1" style="color:var(--cta-green);"></i> Editorial Rating: 9.1 / 10
           </span>
           <span style="font-size: 0.82rem; font-weight: 600; color: var(--text-dark);">
-            <i class="fa-solid fa-shield-halved me-1" style="color: var(--cta-green);"></i> 60-Day Satisfaction Guarantee
+            <i class="fa-solid fa-shield-halved me-1" style="color: var(--cta-green);"></i> 60-Day Satisfaction Guarantee &bull; No Autoship
           </span>
         </div>
         <p style="font-size: 0.9rem; color: var(--text-body); margin-bottom: 12px;">
-          <strong>Quick Summary:</strong> Once-daily auditory wellness capsule with Magnesium Glycinate, 95% Curcuminoids Turmeric, CoQ10, ALA &amp; Butcher's Broom + L-Carnitine. One-time purchase via BuyGoods, starting at <strong>$49/bottle</strong> on the 6-bottle bundle.
+          <strong>Who It Fits Best:</strong> Adults looking for a simple <strong>1-capsule-a-day</strong> routine with Magnesium Glycinate, 95% Curcuminoids Turmeric, CoQ10, ALA &amp; Butcher's Broom + L-Carnitine to support calm focus and auditory wellness over 60–180 days (not an instant drug). One-time bundles from <strong>$49/bottle</strong> via BuyGoods.
         </p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="width: 100%; padding: 12px 20px; font-size: 0.95rem;">
-          Check Official Packages &amp; Availability <i class="fa-solid fa-arrow-right ms-2"></i>
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="width: 100%; padding: 12px 20px; font-size: 0.95rem; background: var(--cta-bg);">
+          See Official Packages &amp; 60-Day Guarantee <i class="fa-solid fa-arrow-right ms-2"></i>
         </a>
+        <span class="cta-microcopy text-center">Official BuyGoods Checkout &bull; Fast &amp; Free Shipping on 3- &amp; 6-Bottle Bundles</span>
       </div>
 
       <!-- Jump Navigation (Desktop) -->
@@ -890,8 +898,9 @@
 
       <!-- Mid-Story CTA -->
       <div class="cta-block my-4">
-        <p><i class="fa-solid fa-bolt me-2" style="color:var(--cta-green);"></i> Looking for a simple once-daily auditory wellness routine? Check current bundle tiers and 60-day guarantee terms.</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener">See Official Buzz Balance Bundles <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <p><i class="fa-solid fa-bolt me-2" style="color:var(--cta-green);"></i> Want to see the 60-, 90-, and 180-day bundle options and 60-day satisfaction terms?</p>
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">Check Official Buzz Balance Bundles <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <span class="cta-microcopy">One-Time Order via BuyGoods &bull; Protected by 60-Day Satisfaction Guarantee</span>
       </div>
 
       <p><strong>Weeks 9–12: Consistent, Grounded Support</strong></p>
@@ -923,8 +932,9 @@
       </div>
       <!-- INLINE CTA #1 -->
       <div class="cta-block mt-4">
-        <p><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> Want to check current bundle pricing and availability? Visit the official Buzz Balance page below.</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener">Check Official Buzz Balance Pricing <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <p><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> Ready to view current per-bottle pricing and stock availability on the official page?</p>
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">View Official Buzz Balance Offer <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <span class="cta-microcopy">Fast &amp; Free Shipping on 3- &amp; 6-Bottle Bundles &bull; 60-Day Satisfaction Guarantee</span>
       </div>
     </div>
   </section>
@@ -1327,7 +1337,8 @@
       <!-- Post-Testimonials CTA -->
       <div class="cta-block mt-4">
         <p><i class="fa-solid fa-shield-halved me-2" style="color:var(--cta-green);"></i> Ready to compare Buzz Balance bundle tiers with 60-day satisfaction terms and fast &amp; free shipping on 3- and 6-bottle options?</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener">Compare Official Bundles Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">Compare Official Bundles Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <span class="cta-microcopy">One-Time Order via BuyGoods &bull; 60-Day Satisfaction Guarantee</span>
       </div>
     </div>
   </section>
@@ -1351,7 +1362,7 @@
   <section id="packages" class="bg-white">
     <div class="container" style="max-width:920px;">
       <h2>Buzz Balance Official Packages &amp; Pricing (2026)</h2>
-      <p style="color:var(--text-muted);">Select the package that fits your routine and save more on multi-bottle supplies:</p>
+      <p style="color:var(--text-muted);">Select the package that fits your routine and save more on multi-bottle supplies — the <strong>3-bottle (90-day)</strong> and <strong>6-bottle (180-day)</strong> bundles match full multi-week wellness cycles and include fast &amp; free shipping:</p>
       
       <div class="row flex-wrap g-4 mt-2">
         <!-- Starter Package (2 Bottles) -->
@@ -1362,9 +1373,9 @@
                 <img src="kit-2.webp" alt="Buzz Balance 2 Bottles Starter 60-Day Supply" class="package-img" loading="lazy">
               </a>
               <p class="bottle-count">2 Bottles (Starter)</p>
-              <p class="supply-days">60-Day Supply</p>
+              <p class="supply-days">60-Day Supply &bull; ~$2.63/day</p>
               <div class="package-price-tag">$79 <small>/ bottle</small></div>
-              <p class="package-total-line">Total: <s>$358</s> <strong>$158</strong></p>
+              <p class="package-total-line">Total: <s>$358</s> <strong>$158</strong> (One-Time)</p>
               <ul class="package-perks">
                 <li><i class="fa-solid fa-check me-2" style="color:var(--cta-green);"></i>Once-Daily Capsule Routine</li>
                 <li><i class="fa-solid fa-check me-2" style="color:var(--cta-green);"></i>60-Day Satisfaction Guarantee</li>
@@ -1386,9 +1397,9 @@
                 <img src="kit-6.webp" alt="Buzz Balance 6 Bottles Best Seller 180-Day Supply" class="package-img" loading="lazy">
               </a>
               <p class="bottle-count">6 Bottles (Best Seller)</p>
-              <p class="supply-days">180-Day Supply</p>
+              <p class="supply-days">180-Day Supply &bull; ~$1.63/day</p>
               <div class="package-price-tag">$49 <small>/ bottle</small></div>
-              <p class="package-total-line">Total: <s>$1,074</s> <strong>$294</strong></p>
+              <p class="package-total-line">Total: <s>$1,074</s> <strong>$294</strong> (One-Time)</p>
               <ul class="package-perks">
                 <li><i class="fa-solid fa-check me-2" style="color:var(--cta-green);"></i><strong>Lowest Price ($49/Bottle)</strong></li>
                 <li><i class="fa-solid fa-check me-2" style="color:var(--cta-green);"></i><strong>60-Day Satisfaction Guarantee</strong></li>
@@ -1396,7 +1407,7 @@
               </ul>
             </div>
             <div>
-              <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="package-cta" rel="nofollow sponsored noopener" style="background:var(--primary-green);">Claim 6-Bottle Deal <i class="fa-solid fa-arrow-right ms-1"></i></a>
+              <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="package-cta" rel="nofollow sponsored noopener" style="background:var(--cta-bg);">Claim 6-Bottle Deal <i class="fa-solid fa-arrow-right ms-1"></i></a>
             </div>
           </div>
         </div>
@@ -1409,9 +1420,9 @@
                 <img src="kit-3.webp" alt="Buzz Balance 3 Bottles Standard 90-Day Supply" class="package-img" loading="lazy">
               </a>
               <p class="bottle-count">3 Bottles (Standard)</p>
-              <p class="supply-days">90-Day Supply</p>
+              <p class="supply-days">90-Day Supply &bull; ~$2.30/day</p>
               <div class="package-price-tag">$69 <small>/ bottle</small></div>
-              <p class="package-total-line">Total: <s>$537</s> <strong>$207</strong></p>
+              <p class="package-total-line">Total: <s>$537</s> <strong>$207</strong> (One-Time)</p>
               <ul class="package-perks">
                 <li><i class="fa-solid fa-check me-2" style="color:var(--cta-green);"></i>Save $330 Today</li>
                 <li><i class="fa-solid fa-check me-2" style="color:var(--cta-green);"></i>60-Day Satisfaction Guarantee</li>
@@ -1450,7 +1461,8 @@
 
       <div class="cta-block mt-4">
         <p><i class="fa-solid fa-shield-check me-2" style="color:var(--cta-green);"></i> <strong>Editorial Audit Verdict:</strong> Buzz Balance is a legitimate once-daily auditory wellness supplement backed by a 60-day satisfaction guarantee through official checkout.</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener">Go to Official Buzz Balance Page <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">Go to Official Buzz Balance Page <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <span class="cta-microcopy">Authorized BuyGoods Checkout &bull; 60-Day Satisfaction Guarantee</span>
       </div>
     </div>
   </section>
