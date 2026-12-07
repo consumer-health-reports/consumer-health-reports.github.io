@@ -31,7 +31,7 @@
     <priority>0.95</priority>
   </url>
 
-  <!-- Institutional & Legal Pages -->
+  <!-- Institutional & Legal Pages (EN) -->
   <url>
     <loc>https://consumer-health-reports.github.io/about/</loc>
     <lastmod>2026-11-17</lastmod>
@@ -49,6 +49,28 @@
   <url>
     <loc>https://consumer-health-reports.github.io/terms-of-use/</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Institutional & Legal Pages (FR) -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/methodologie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/politique-de-confidentialite/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/conditions-d-utilisation/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
