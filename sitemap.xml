@@ -514,4 +514,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 56: Boost Surge X -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/boost-surge-x-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
