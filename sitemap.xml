@@ -506,4 +506,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 55 (EN/UK): MedicGLP -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/medicglp-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
