@@ -498,4 +498,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 54: Corivitus -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/corivitus-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
