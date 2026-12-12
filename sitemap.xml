@@ -578,4 +578,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 64: MemoHoney -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/memohoney-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
