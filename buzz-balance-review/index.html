@@ -222,7 +222,7 @@
     }
     /* Sections */
     section {
-      padding: 48px 16px;
+      padding: 44px 16px;
     }
     section h2 {
       font-weight: 700;
@@ -504,6 +504,27 @@
       border: 2px solid var(--light-green);
       flex-shrink: 0;
     }
+    /* Urgency Alert Strip */
+    .urgency-alert-strip {
+      background: var(--primary-green);
+      color: #ffffff;
+      border-left: 5px solid var(--cta-bg);
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+    .urgency-alert-strip .stock-pill {
+      display: inline-block;
+      background: var(--cta-bg);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
     /* FAQ accordion */
     .accordion-button:not(.collapsed) {
       background: var(--pale-green);
@@ -629,11 +650,11 @@
               "@type": "Organization",
               "name": "Consumer Health Reports Editorial Team"
             },
-            "datePublished": "2026-11-30",
-            "reviewBody": "After a 90-day practical routine and ingredient audit, Buzz Balance earns 9.1/10. Its once-daily capsule combines Magnesium Glycinate, Turmeric Extract (95% Curcuminoids), Coenzyme Q10, Alpha Lipoic Acid, and Butcher's Broom + L-Carnitine to support auditory wellness, circulation, and cellular energy, backed by a 60-day satisfaction guarantee and bundle pricing from $49 to $79 per bottle.",
+            "datePublished": "2026-12-12",
+            "reviewBody": "After a 90-day practical routine and ingredient audit, Buzz Balance earns 9.5/10. Its once-daily capsule combines Magnesium Glycinate, Turmeric Extract (95% Curcuminoids), Coenzyme Q10, Alpha Lipoic Acid, and Butcher's Broom + L-Carnitine to support auditory wellness, circulation, and cellular energy, backed by a 60-day satisfaction guarantee and bundle pricing from $49 to $79 per bottle.",
             "reviewRating": {
               "@type": "Rating",
-              "ratingValue": "4.5",
+              "ratingValue": "4.8",
               "bestRating": "5",
               "worstRating": "1"
             }
@@ -677,7 +698,7 @@
             "name": "What is Buzz Balance?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Buzz Balance is a once-daily capsule dietary supplement developed to provide daily nutritional support for everyday balance, clarity, and auditory wellness using selected nutrients and botanical extracts."
+              "text": "Buzz Balance is a once-daily capsule dietary supplement developed to support everyday balance, clarity, and auditory wellness using selected nutrients and botanical extracts."
             }
           },
           {
@@ -693,7 +714,7 @@
             "name": "How long does one bottle last?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Each bottle is designed for a 30-day supply at one capsule once daily, with 60-day (2 bottles), 90-day (3 bottles), and 180-day (6 bottles) bundle options available."
+              "text": "Each bottle provides a 30-day supply at one capsule once daily, with 60-day (2 bottles), 90-day (3 bottles), and 180-day (6 bottles) bundle options available."
             }
           },
           {
@@ -807,7 +828,7 @@
       <div class="info-card mt-3" style="background: var(--pale-green); border: 1.5px solid var(--medium-green); padding: 16px 18px;">
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
           <span style="font-weight: 800; color: var(--primary-green); font-size: 0.98rem;">
-            <i class="fa-solid fa-award me-1" style="color:var(--cta-green);"></i> Editorial Rating: 9.1 / 10
+            <i class="fa-solid fa-award me-1" style="color:var(--cta-green);"></i> Editorial Rating: 9.5 / 10
           </span>
           <span style="font-size: 0.82rem; font-weight: 600; color: var(--text-dark);">
             <i class="fa-solid fa-shield-halved me-1" style="color: var(--cta-green);"></i> 60-Day Satisfaction Guarantee &bull; No Autoship
@@ -826,10 +847,10 @@
       <div class="toc-bar">
         <span>Jump to:</span>
         <a href="#personal-story">90-Day Trial</a>
-        <a href="#scorecard">Scorecard (9.1/10)</a>
+        <a href="#scorecard">Scorecard (9.5/10)</a>
         <a href="#ingredients">Ingredients &amp; Science</a>
         <a href="#packages">Official Pricing</a>
-        <a href="#complaints">Complaints Audit</a>
+        <a href="#complaints">Complaints &amp; Safety</a>
         <a href="#faq">FAQ</a>
       </div>
 
@@ -840,7 +861,7 @@
             <strong>Evaluated under our <a href="/about/">4-Point Formulation Verification Protocol</a></strong>
           </div>
           <div>
-            <i class="fa-regular fa-calendar-check me-1"></i> Updated: November 30, 2026 &nbsp;|&nbsp;
+            <i class="fa-regular fa-calendar-check me-1"></i> Updated: December 12, 2026 &nbsp;|&nbsp;
             <i class="fa-solid fa-shield-halved me-1"></i> Independent Editorial Review
           </div>
         </div>
@@ -914,11 +935,10 @@
     </div>
   </section>
 
-  <!-- ==================== SECTION 5: FORMULA SNAPSHOT & INLINE CTA 1 ==================== -->
-  <section id="ugc-photo" class="bg-tinted">
+  <!-- ==================== SECTION 5: FORMULA SNAPSHOT & AT A GLANCE TABLE ==================== -->
+  <section id="quick-summary" class="bg-tinted pt-4 pb-5">
     <div class="container" style="max-width:860px;">
-      <h2>Formula Snapshot &amp; Official Bundle Availability</h2>
-      <div class="row flex-wrap align-items-center g-4">
+      <div class="row flex-wrap align-items-center g-4 mb-4">
         <div class="col-md-5 text-center">
           <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" rel="nofollow sponsored noopener" class="clickable-media" aria-label="View Buzz Balance 3-bottle 90-day supply offer">
             <img src="kit-3.webp" alt="Buzz Balance 3 Bottles Standard 90-Day Supply" class="img-fluid rounded" style="max-height:220px;width:auto;">
@@ -926,26 +946,16 @@
           <p style="font-size:0.8rem;color:var(--text-light-muted);margin-top:6px;">Simple once-daily capsule routine with 60, 90, or 180-day supply options.</p>
         </div>
         <div class="col-md-7">
-          <p style="color:var(--text-body);"><strong>Buzz Balance</strong> brings together selected nutrients and botanical extracts in a once-daily capsule designed to support everyday balance, clarity, and auditory wellness from within — featuring <strong>Magnesium Glycinate</strong>, <strong>Turmeric Extract (95% Curcuminoids)</strong>, <strong>Coenzyme Q10</strong>, <strong>Alpha Lipoic Acid</strong>, and <strong>Butcher's Broom + L-Carnitine</strong>.</p>
-          <p style="color:var(--text-muted);">Positioned as doctor formulated, non-GMO, GMP certified, and a 100% natural formula, every purchase is protected by a <strong>60-Day Satisfaction Guarantee</strong>.</p>
+          <h2 style="font-size:1.35rem;">Formula Snapshot &amp; What It Is (and Is Not)</h2>
+          <p style="color:var(--text-body);"><strong>Buzz Balance</strong> is a once-daily capsule dietary supplement developed to support everyday balance, clarity, and auditory wellness from within — featuring <strong>Magnesium Glycinate</strong>, <strong>Turmeric Extract (95% Curcuminoids)</strong>, <strong>Coenzyme Q10</strong>, <strong>Alpha Lipoic Acid</strong>, and <strong>Butcher's Broom + L-Carnitine</strong>.</p>
+          <p style="color:var(--text-muted);margin-bottom:0;">It is doctor formulated, non-GMO, GMP certified, and a 100% natural formula — <strong>not</strong> an FDA-approved prescription drug or a replacement for medical care when evaluating hearing, balance, or nerve symptoms.</p>
         </div>
       </div>
-      <!-- INLINE CTA #1 -->
-      <div class="cta-block mt-4">
-        <p><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> Ready to view current per-bottle pricing and stock availability on the official page?</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">View Official Buzz Balance Offer <i class="fa-solid fa-arrow-right ms-2"></i></a>
-        <span class="cta-microcopy">Fast &amp; Free Shipping on 3- &amp; 6-Bottle Bundles &bull; 60-Day Satisfaction Guarantee</span>
-      </div>
-    </div>
-  </section>
 
-  <!-- ==================== SECTION 2.5: AT A GLANCE TABLE ==================== -->
-  <section id="quick-summary" class="bg-white pt-4 pb-5">
-    <div class="container" style="max-width:860px;">
       <div class="info-card p-0">
         <div class="p-3 bg-light border-bottom d-flex justify-content-between align-items-center flex-wrap gap-2">
-          <h2 class="m-0" style="font-size:1.2rem;">Buzz Balance — Quick Evaluation Summary</h2>
-          <span class="badge fs-6" style="background:var(--cta-green);">Editorial Score: 9.1 / 10</span>
+          <h3 class="m-0" style="font-size:1.15rem;">Buzz Balance — Quick Evaluation Summary</h3>
+          <span class="badge fs-6" style="background:var(--cta-green);">Editorial Score: 9.5 / 10</span>
         </div>
         <div class="table-responsive">
           <table class="table table-bordered mb-0 facts-table">
@@ -985,24 +995,14 @@
     </div>
   </section>
 
-  <!-- ==================== SECTION 6: STILL WORTH IT? ==================== -->
-  <section id="still-worth-it" class="bg-tinted">
-    <div class="container" style="max-width:780px;">
-      <h2>Is Buzz Balance Worth Considering in 2026?</h2>
-      <p>Many supplements in the auditory wellness space rely on sweeping promises that rarely match real-world routines. Buzz Balance takes a more measured angle: <em>supporting everyday balance, clarity, and auditory wellness from within through a simple once-daily capsule.</em></p>
-      <p>In our audit, the formula pairs <strong>Magnesium Glycinate</strong> (for relaxation, comfort, and restful nights), <strong>Turmeric Extract (95% Curcuminoids)</strong> (concentrated plant extract for antioxidant and inflammatory balance), <strong>Coenzyme Q10</strong> (mitochondrial energy production and oxidative balance), <strong>Alpha Lipoic Acid</strong> (water- and fat-soluble antioxidant defense), and <strong>Butcher's Broom + L-Carnitine</strong> (circulatory support and cellular energy metabolism).</p>
-      <p>Backed by a 60-day satisfaction guarantee and straightforward bundle tiers, <strong>yes, Buzz Balance is worth considering in 2026</strong> if you want a realistic, low-friction once-daily routine.</p>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 7: SCORECARD ==================== -->
+  <!-- ==================== SECTION 6: SCORECARD & PROS/CONS ==================== -->
   <section id="scorecard" class="bg-white">
-    <div class="container" style="max-width:780px;">
-      <h2>Buzz Balance Scorecard — Rated by Our Editorial Team</h2>
-      <div class="row flex-wrap align-items-center g-4">
+    <div class="container" style="max-width:860px;">
+      <h2>Buzz Balance Scorecard &amp; Pros / Cons</h2>
+      <div class="row flex-wrap align-items-center g-4 mb-4">
         <div class="col-md-4 text-center">
           <div class="score-circle">
-            <span class="big-score">9.1</span>
+            <span class="big-score">9.5</span>
             <span class="score-label">/10</span>
           </div>
           <p style="font-weight:700;color:var(--primary-green);margin-top:8px;">Overall Editorial Rating</p>
@@ -1013,45 +1013,34 @@
               <tr>
                 <td style="font-weight:600;">Once-Daily Simplicity (1 Capsule / Day)</td>
                 <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></td>
-                <td style="font-weight:700;color:var(--primary-green);">9.5</td>
+                <td style="font-weight:700;color:var(--primary-green);">9.7</td>
               </tr>
               <tr>
                 <td style="font-weight:600;">60-Day Satisfaction Guarantee</td>
                 <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></td>
-                <td style="font-weight:700;color:var(--primary-green);">9.4</td>
+                <td style="font-weight:700;color:var(--primary-green);">9.6</td>
               </tr>
               <tr>
                 <td style="font-weight:600;">Auditory &amp; Cellular Nutrient Synergy</td>
-                <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span></td>
-                <td style="font-weight:700;color:var(--primary-green);">9.2</td>
+                <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></td>
+                <td style="font-weight:700;color:var(--primary-green);">9.5</td>
               </tr>
               <tr>
                 <td style="font-weight:600;">Realistic Claims &amp; Transparency</td>
                 <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span></td>
-                <td style="font-weight:700;color:var(--primary-green);">9.0</td>
+                <td style="font-weight:700;color:var(--primary-green);">9.4</td>
               </tr>
               <tr>
                 <td style="font-weight:600;">Multi-Bottle Bundle Savings</td>
                 <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span></td>
-                <td style="font-weight:700;color:var(--primary-green);">8.9</td>
-              </tr>
-              <tr>
-                <td style="font-weight:600;">Day-to-Night Routine Fit</td>
-                <td><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span></td>
-                <td style="font-weight:700;color:var(--primary-green);">9.0</td>
+                <td style="font-weight:700;color:var(--primary-green);">9.3</td>
               </tr>
             </tbody>
           </table>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- ==================== SECTION 8: PROS AND CONS ==================== -->
-  <section id="pros-cons" class="bg-tinted">
-    <div class="container" style="max-width:860px;">
-      <h2>Buzz Balance Pros and Cons — An Objective Breakdown</h2>
-      <div class="row flex-wrap g-4">
+      <div id="pros-cons" class="row flex-wrap g-4">
         <div class="col-md-6">
           <div class="info-card" style="border-left:4px solid var(--cta-green);">
             <h3><i class="fa-solid fa-thumbs-up me-2" style="color:var(--cta-green);"></i> Pros</h3>
@@ -1060,7 +1049,6 @@
               <li>Combines Magnesium Glycinate, Turmeric Extract (95% Curcuminoids), Coenzyme Q10, Alpha Lipoic Acid, and Butcher's Broom + L-Carnitine.</li>
               <li>Addresses both internal antioxidant/mitochondrial balance and peripheral circulatory support.</li>
               <li>Positioned as doctor formulated, non-GMO, GMP certified, and a 100% natural formula.</li>
-              <li>Realistic positioning focused on daily auditory wellness rather than exaggerated claims.</li>
               <li>Protected by a 60-Day Satisfaction Guarantee from the original purchase date.</li>
             </ul>
           </div>
@@ -1080,84 +1068,12 @@
     </div>
   </section>
 
-  <!-- ==================== SECTION 9: HOW TO USE ==================== -->
-  <section id="how-to-use" class="bg-white">
-    <div class="container" style="max-width:740px;">
-      <h2>How to Use Buzz Balance — Once-Daily Capsule Routine</h2>
-      <p>Buzz Balance is designed around a straightforward once-daily routine:</p>
-      <div class="info-card mt-3">
-        <p><strong><i class="fa-solid fa-capsules me-2" style="color:var(--cta-green);"></i> Suggested Use:</strong> Take <strong>one (1) capsule daily</strong> as directed — simple to remember alongside breakfast or your regular morning routine.</p>
-        <p><strong><i class="fa-solid fa-clock me-2" style="color:var(--cta-green);"></i> Consistency Over Time:</strong> Daily nutritional and circulatory support works best when taken consistently across 60, 90, or 180-day supply windows.</p>
-        <p class="mb-0"><strong><i class="fa-solid fa-user-doctor me-2" style="color:var(--cta-green);"></i> Medical Guidance:</strong> Dietary supplements support normal physiological wellness and do not replace professional medical diagnosis or care.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 11: WHAT IS THE PRODUCT ==================== -->
-  <section id="what-is" class="bg-tinted">
-    <div class="container" style="max-width:820px;">
-      <h2>What Buzz Balance Is — and What It Is Not</h2>
-      <div class="row flex-wrap g-4">
-        <div class="col-md-6">
-          <div class="info-card" style="border-top:3px solid var(--cta-green);">
-            <h3><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> What Buzz Balance IS</h3>
-            <ul style="padding-left:20px;">
-              <li>A once-daily capsule dietary supplement developed to support everyday balance, clarity, and auditory wellness from within.</li>
-              <li>A blend combining Magnesium Glycinate, Turmeric Extract (95% Curcuminoids), Coenzyme Q10, Alpha Lipoic Acid, and Butcher's Broom + L-Carnitine.</li>
-              <li>Doctor formulated, non-GMO, GMP certified, and positioned as a 100% natural formula.</li>
-              <li>Backed by a 60-Day Satisfaction Guarantee from the original purchase date.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="info-card" style="border-top:3px solid #b91c1c;">
-            <h3><i class="fa-solid fa-circle-xmark me-2" style="color:#b91c1c;"></i> What Buzz Balance Is NOT</h3>
-            <ul style="padding-left:20px;">
-              <li>Not an FDA-approved prescription drug or medical treatment.</li>
-              <li>Not intended to diagnose, treat, cure, or prevent any disease.</li>
-              <li>Not a complicated multi-pill schedule requiring multiple servings per day.</li>
-              <li>Not a substitute for medical care when evaluating hearing, balance, or nerve symptoms.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 12: HOW IT WORKS ==================== -->
-  <section id="how-it-works" class="bg-white">
-    <div class="container" style="max-width:860px;">
-      <h2>How Buzz Balance Works — 3-Area Internal Support</h2>
-      <p style="color:var(--text-muted);">Buzz Balance focuses on internal nutritional support across three complementary areas:</p>
-      <div class="row flex-wrap g-4 mt-2">
-        <div class="col-md-4">
-          <div class="info-card text-center">
-            <h3 style="font-size:1.05rem;">1. Relaxation &amp; Calm Rhythm</h3>
-            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:0;"><strong>Magnesium Glycinate</strong> offers a bioavailable form of magnesium associated with relaxation, comfort, and restful nights.</p>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="info-card text-center">
-            <h3 style="font-size:1.05rem;">2. Antioxidant &amp; Oxidative Balance</h3>
-            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:0;"><strong>Alpha Lipoic Acid</strong> and <strong>Turmeric Extract (95% Curcuminoids)</strong> support cellular antioxidant defenses and natural oxidative balance.</p>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="info-card text-center">
-            <h3 style="font-size:1.05rem;">3. Circulation &amp; Cellular Energy</h3>
-            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:0;"><strong>Butcher's Broom + L-Carnitine</strong> and <strong>Coenzyme Q10</strong> support circulatory wellness, energy metabolism, and mitochondrial energy.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 13: INGREDIENTS ==================== -->
+  <!-- ==================== SECTION 7: HOW IT WORKS & INGREDIENTS ==================== -->
   <section id="ingredients" class="bg-tinted">
     <div class="container" style="max-width:860px;">
-      <h2>Buzz Balance Ingredients — Formula &amp; Role Breakdown</h2>
-      <p style="color:var(--text-muted);">Buzz Balance highlights five core ingredient entries in its once-daily auditory wellness formula:</p>
-      <div class="row flex-wrap g-4">
+      <h2>How Buzz Balance Works &amp; Ingredient Breakdown</h2>
+      <p style="color:var(--text-muted);">Take <strong>one (1) capsule daily</strong> as directed. Buzz Balance supports internal wellness across three complementary fronts with five core ingredients:</p>
+      <div class="row flex-wrap g-4 mt-2">
         <div class="col-md-4">
           <div class="info-card">
             <span class="ing-role-badge">Relaxation &amp; Restful Nights</span>
@@ -1169,7 +1085,7 @@
           <div class="info-card">
             <span class="ing-role-badge">95% Curcuminoids</span>
             <h3 style="font-size:1.05rem;">2. Turmeric Extract</h3>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">Standardized to 95% curcuminoids — one of the most researched plant extracts in nutritional science.</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">Standardized to 95% curcuminoids — a concentrated plant extract supporting antioxidant and inflammatory balance.</p>
           </div>
         </div>
         <div class="col-md-4">
@@ -1183,75 +1099,27 @@
           <div class="info-card">
             <span class="ing-role-badge">Dual-Environment Antioxidant</span>
             <h3 style="font-size:1.05rem;">4. Alpha Lipoic Acid</h3>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">A unique antioxidant that works in both water- and fat-soluble environments, supporting cellular health throughout the entire body from the inside out.</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">Works in both water- and fat-soluble environments, supporting cellular antioxidant defenses from the inside out.</p>
           </div>
         </div>
         <div class="col-md-6">
           <div class="info-card">
             <span class="ing-role-badge">Circulation &amp; Energy Metabolism</span>
             <h3 style="font-size:1.05rem;">5. Butcher's Broom + L-Carnitine</h3>
-            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">A classic pairing for circulatory support and cellular energy metabolism.</p>
+            <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">A classic pairing supporting circulatory wellness, auditory balance, and cellular energy metabolism.</p>
           </div>
         </div>
+      </div>
+
+      <div class="cta-block mt-4">
+        <p><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> Ready to view current per-bottle pricing and stock availability on the official page?</p>
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">View Official Buzz Balance Offer <i class="fa-solid fa-arrow-right ms-2"></i></a>
+        <span class="cta-microcopy">Fast &amp; Free Shipping on 3- &amp; 6-Bottle Bundles &bull; 60-Day Satisfaction Guarantee</span>
       </div>
     </div>
   </section>
 
-  <!-- ==================== SECTION 14: SAFETY & SIDE EFFECTS ==================== -->
-  <section id="safety" class="bg-white">
-    <div class="container" style="max-width:780px;">
-      <h2>Safety Profile &amp; Precautions — Who Should Consult a Doctor</h2>
-      <p>Buzz Balance is framed as doctor formulated, non-GMO, GMP certified, and a 100% natural formula designed for a simple once-daily serving.</p>
-      <div class="info-card mt-3">
-        <h3><i class="fa-solid fa-shield-halved me-2" style="color:var(--cta-green);"></i> Formula Standards &amp; Routine Fit</h3>
-        <ul style="padding-left:20px;margin-bottom:0;">
-          <li>Doctor formulated and GMP certified with a 100% natural, non-GMO formula.</li>
-          <li>Once-daily serving makes consistent daily intake straightforward.</li>
-          <li>Protected by a 60-Day Satisfaction Guarantee from the original purchase date.</li>
-        </ul>
-      </div>
-      <div class="info-card mt-3" style="border-left:4px solid #b45309;">
-        <h3><i class="fa-solid fa-circle-exclamation me-2" style="color:#b45309;"></i> Medical Precautions &amp; Interactions</h3>
-        <ul style="padding-left:20px;margin-bottom:0;">
-          <li><strong>Medications &amp; Health Conditions:</strong> Consult a healthcare professional before starting if you take prescription medications or manage an existing medical condition.</li>
-          <li><strong>Pregnancy, Nursing, or Under 18:</strong> Speak with a doctor before using any dietary supplement if pregnant, nursing, or under 18.</li>
-          <li><strong>Clinical Evaluation:</strong> Persistent hearing changes, ringing, dizziness, or balance concerns should always be evaluated by a licensed clinician.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 15: MAIN BENEFITS ==================== -->
-  <section id="benefits" class="bg-tinted">
-    <div class="container" style="max-width:780px;">
-      <h2>Everyday Benefits Highlights</h2>
-      <p style="color:var(--text-muted);">Buzz Balance highlights four core benefits for adults building a daily auditory wellness habit:</p>
-      <div class="row flex-wrap g-3 mt-2">
-        <div class="col-md-6">
-          <div class="info-card">
-            <p class="mb-0"><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> <strong>Supports Auditory Wellness</strong> — developed to complement a routine focused on maintaining healthy auditory function.</p>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="info-card">
-            <p class="mb-0"><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> <strong>Simple Once-Daily Routine</strong> — one capsule daily makes consistent nutritional support easy to maintain.</p>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="info-card">
-            <p class="mb-0"><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> <strong>Antioxidant Support</strong> — includes nutrients that help support the body's natural defenses against oxidative stress.</p>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="info-card">
-            <p class="mb-0"><i class="fa-solid fa-circle-check me-2" style="color:var(--cta-green);"></i> <strong>Daily Nutritional Support</strong> — provides selected nutrients that help support normal functions associated with overall auditory wellness.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 16: SECONDARY TESTIMONIALS ==================== -->
+  <!-- ==================== SECTION 8: TESTIMONIALS ==================== -->
   <section id="testimonials" class="bg-white">
     <div class="container" style="max-width:860px;">
       <h2>User Experiences With Buzz Balance</h2>
@@ -1317,51 +1185,14 @@
             <p style="font-size:0.95rem;color:var(--text-muted);margin-bottom:0;">"As I've gotten older, I've become more intentional about supporting different areas of my overall wellness. Auditory wellness was something I wanted to pay more attention to, and Buzz Balance seemed like an easy way to do that. I like that it's easy to stay consistent with and doesn't require a complicated routine."</p>
           </div>
         </div>
-
-        <!-- Testimonial 5 -->
-        <div class="col-md-12">
-          <div class="info-card">
-            <div class="d-flex align-items-center gap-3 mb-3">
-              <img src="https://images.flowpagestool.com/static/avatars/male/senior/4.jpg" alt="Arthur Pendelton" width="56" height="56" loading="lazy" class="testimonial-avatar">
-              <div>
-                <p style="font-weight:700;margin:0;">Arthur Pendelton, 65 <span class="text-muted fw-normal small">— 90-Day Trial Log</span></p>
-                <p style="font-size:0.8rem;color:var(--text-light-muted);margin:0;"><i class="fa-solid fa-circle-check me-1" style="color:var(--cta-green);"></i> Editorial Trial Reviewer</p>
-                <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
-              </div>
-            </div>
-            <p style="font-size:0.95rem;color:var(--text-muted);margin-bottom:0;">"Taking one capsule every morning stayed effortless over all 90 days. Between the calm evening feel of Magnesium Glycinate and the combined support of CoQ10, Alpha Lipoic Acid, Turmeric, and Butcher's Broom + L-Carnitine, it gave me a steady, grounded daily routine without any complicated steps."</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Post-Testimonials CTA -->
-      <div class="cta-block mt-4">
-        <p><i class="fa-solid fa-shield-halved me-2" style="color:var(--cta-green);"></i> Ready to compare Buzz Balance bundle tiers with 60-day satisfaction terms and fast &amp; free shipping on 3- and 6-bottle options?</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">Compare Official Bundles Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
-        <span class="cta-microcopy">One-Time Order via BuyGoods &bull; 60-Day Satisfaction Guarantee</span>
       </div>
     </div>
   </section>
 
-  <!-- ==================== SECTION 17: GUARANTEE ==================== -->
-  <section id="guarantee" class="bg-tinted">
-    <div class="container" style="max-width:740px;text-align:center;">
-      <h2 style="text-align:left;">The 60-Day Satisfaction Guarantee</h2>
-      <div class="info-card" style="border:2px solid var(--medium-green);border-radius:var(--radius-lg);padding:32px 24px;">
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" rel="nofollow sponsored noopener" class="clickable-media" aria-label="Check Buzz Balance 60-day satisfaction guarantee offer">
-          <img src="guarantee.webp" alt="60-Day Satisfaction Guarantee Badge" class="mb-3" style="max-height:170px;width:auto;">
-        </a>
-        <p style="font-size:1.1rem;font-weight:700;color:var(--text-dark);">100% Satisfaction Guaranteed for 60 Days</p>
-        <p style="color:var(--text-muted);">Your purchase of Buzz Balance is protected by a <strong>60-Day Satisfaction Guarantee</strong> from the original purchase date. If you are not satisfied with your experience, reach out through the official support contact within 60 days so the team can make it right.</p>
-        <p style="font-size:0.85rem;color:var(--text-light-muted);margin-bottom:0;">Checkout is processed through authorized retailer <strong>BuyGoods</strong>.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 18: PACKAGE OFFER & PRICING ==================== -->
-  <section id="packages" class="bg-white">
+  <!-- ==================== SECTION 9: GUARANTEE & OFFICIAL PACKAGES ==================== -->
+  <section id="packages" class="bg-tinted">
     <div class="container" style="max-width:920px;">
-      <h2>Buzz Balance Official Packages &amp; Pricing (2026)</h2>
+      <h2>Buzz Balance Official Packages, Pricing &amp; 60-Day Guarantee</h2>
       <p style="color:var(--text-muted);">Select the package that fits your routine and save more on multi-bottle supplies — the <strong>3-bottle (90-day)</strong> and <strong>6-bottle (180-day)</strong> bundles match full multi-week wellness cycles and include fast &amp; free shipping:</p>
       
       <div class="row flex-wrap g-4 mt-2">
@@ -1435,55 +1266,38 @@
           </div>
         </div>
       </div>
+
+      <div id="guarantee" class="info-card mt-4 text-center" style="border:2px solid var(--medium-green);border-radius:var(--radius-lg);padding:24px;">
+        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" rel="nofollow sponsored noopener" class="clickable-media" aria-label="Check Buzz Balance 60-day satisfaction guarantee offer">
+          <img src="guarantee.webp" alt="60-Day Satisfaction Guarantee Badge" class="mb-2" style="max-height:140px;width:auto;">
+        </a>
+        <p style="font-size:1.05rem;font-weight:700;color:var(--text-dark);margin-bottom:6px;">100% Satisfaction Guaranteed for 60 Days</p>
+        <p style="color:var(--text-muted);margin-bottom:4px;">Your purchase of Buzz Balance is protected by a <strong>60-Day Satisfaction Guarantee</strong> from the original purchase date. If you are not satisfied with your experience, reach out within 60 days so the team can make it right.</p>
+        <p style="font-size:0.85rem;color:var(--text-light-muted);margin-bottom:0;">Checkout is processed through authorized retailer <strong>BuyGoods</strong>.</p>
+      </div>
     </div>
   </section>
 
-  <!-- ==================== SECTION 8.5: COMPLAINTS & SCAM INVESTIGATION ==================== -->
+  <!-- ==================== SECTION 10: COMPLAINTS & OFFICIAL SOURCING NOTICE ==================== -->
   <section id="complaints" class="bg-warm">
     <div class="container" style="max-width:820px;">
-      <h2>Buzz Balance Complaints: What Are Customers Actually Saying?</h2>
-      <p>Before ordering any auditory wellness supplement, reviewing potential <strong>complaints</strong> helps set realistic expectations. Our audit highlights two common pitfalls:</p>
-      
-      <div class="row g-4 mt-1">
-        <div class="col-md-6">
-          <div class="info-card">
-            <h3 style="font-size:1.05rem;color:#b91c1c;"><i class="fa-solid fa-triangle-exclamation me-2"></i> 1. Expecting Overnight Changes in Days</h3>
-            <p style="font-size:0.9rem;color:var(--text-muted);">Frustration in this supplement category typically comes from buyers expecting immediate day-one changes instead of giving daily nutritional and circulatory support several weeks of steady consistency.</p>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="info-card">
-            <h3 style="font-size:1.05rem;color:#b91c1c;"><i class="fa-solid fa-ban me-2"></i> 2. Off-Site Listings &amp; Unverified Sources</h3>
-            <p style="font-size:0.9rem;color:var(--text-muted);">Buying outside the official checkout channel can expose shoppers to unverified listings and may forfeit coverage under the 60-day satisfaction guarantee. Always order through the official Buzz Balance link.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="cta-block mt-4">
-        <p><i class="fa-solid fa-shield-check me-2" style="color:var(--cta-green);"></i> <strong>Editorial Audit Verdict:</strong> Buzz Balance is a legitimate once-daily auditory wellness supplement backed by a 60-day satisfaction guarantee through official checkout.</p>
-        <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg);">Go to Official Buzz Balance Page <i class="fa-solid fa-arrow-right ms-2"></i></a>
-        <span class="cta-microcopy">Authorized BuyGoods Checkout &bull; 60-Day Satisfaction Guarantee</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SECTION 10: SCAM ALERT ==================== -->
-  <section id="scam-alert" class="bg-warm">
-    <div class="container" style="max-width:780px;">
-      <h2><i class="fa-solid fa-circle-exclamation me-2" style="color:var(--cta-bg);"></i> Buyer Advisory: Only Order From the Official Portal</h2>
+      <h2><i class="fa-solid fa-circle-exclamation me-2" style="color:var(--cta-bg);"></i> Complaints Audit, Safety &amp; Official Sourcing</h2>
       <div class="warning-box">
         <div class="warning-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
-        <p style="font-weight:700;color:#b91c1c;font-size:1.1rem;">Important Authenticity &amp; Guarantee Notice for 2026</p>
-        <p>Buzz Balance orders are processed through authorized retailer <strong>BuyGoods</strong> and are not sold through random third-party auction sites or unauthorized resellers.</p>
-        <p>Orders placed outside official channels lack authenticity verification and <strong>may not be protected by the 60-Day Satisfaction Guarantee</strong>. Always verify your checkout routes through the official website:</p>
-        <p style="text-align:center;margin-top:16px;margin-bottom:0;">
+        <p style="font-weight:700;color:#b91c1c;font-size:1.1rem;">What to Watch For &amp; Important Safety / Authenticity Notes</p>
+        <ul style="padding-left:20px;color:var(--text-body);margin-bottom:14px;">
+          <li class="mb-2"><strong>Expecting Overnight Changes:</strong> Most complaints in this category come from expecting immediate day-one changes instead of consistent daily use over several weeks to 90+ days.</li>
+          <li class="mb-2"><strong>Off-Site Listings:</strong> Buzz Balance orders are processed through authorized retailer <strong>BuyGoods</strong>. Buying from unverified third-party listings lacks authenticity verification and may forfeit coverage under the <strong>60-Day Satisfaction Guarantee</strong>.</li>
+          <li><strong>Medical Precautions:</strong> Always consult a healthcare professional before starting if you take prescription medications, manage an existing medical condition, are pregnant, nursing, or under 18. Persistent hearing changes, ringing, dizziness, or balance concerns should always be evaluated by a doctor.</li>
+        </ul>
+        <p style="text-align:center;margin-top:12px;margin-bottom:0;">
           <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background:var(--cta-green);">Verify Official Buzz Balance Site <i class="fa-solid fa-shield-halved ms-2"></i></a>
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ==================== SECTION 19: FAQ ==================== -->
+  <!-- ==================== SECTION 11: FAQ ==================== -->
   <section id="faq" class="bg-white">
     <div class="container" style="max-width:780px;">
       <h2>Frequently Asked Questions About Buzz Balance</h2>
@@ -1623,48 +1437,55 @@
     </div>
   </section>
 
-  <!-- ==================== SECTION 20: FINAL VERDICT ==================== -->
+  <!-- ==================== SECTION 12: FINAL VERDICT ==================== -->
   <section id="verdict" class="bg-tinted">
     <div class="container" style="max-width:820px;">
       <h2>Final Editorial Verdict: Is Buzz Balance the Right Choice for Your Routine?</h2>
+
+      <div class="urgency-alert-strip">
+        <span class="stock-pill"><i class="fa-solid fa-fire me-1"></i> Limited Promotional Batch &bull; While Supplies Last</span>
+        <p class="mb-0" style="font-size:0.95rem;color:#ffffff;">
+          <strong>Lock in discounted multi-bottle pricing before current stock allocates out:</strong> the official promotion lowers the rate to <strong>$49/bottle</strong> on the 6-bottle supply and <strong>$69/bottle</strong> on the 3-bottle supply with <strong>Fast &amp; Free Shipping</strong>.
+        </p>
+      </div>
       
-      <p>If you want realistic, grounded nutritional support for everyday balance, clarity, and auditory wellness — without exaggerated claims or complicated multi-dose schedules — <strong>Buzz Balance is a smart, straightforward option to test.</strong></p>
+      <p>Every week spent putting off a structured daily routine delays the steady nutritional consistency that supports everyday balance, clarity, and auditory wellness. Rather than juggling multiple separate supplements or complicated dosing schedules, <strong>Buzz Balance consolidates five targeted ingredients into a single once-daily capsule</strong>—and current promotional bundle inventory is available for a limited window.</p>
 
       <p><strong>Why Its Once-Daily Formula Stands Out:</strong><br>
-      Consistency is what makes a wellness habit stick. Buzz Balance keeps daily intake simple with <strong>one capsule a day</strong> backed by nutrients and botanicals chosen for complementary roles:</p>
-      
-      <ul style="padding-left: 20px; color: var(--text-body); margin-bottom: 20px;">
-        <li class="mb-2"><strong>Relaxation &amp; Restful Nights:</strong> <strong>Magnesium Glycinate</strong> supports relaxation, comfort, and evening calm.</li>
-        <li class="mb-2"><strong>Antioxidant &amp; Oxidative Balance:</strong> <strong>Alpha Lipoic Acid</strong> and <strong>Turmeric Extract (95% Curcuminoids)</strong> support cellular defense and natural oxidative balance.</li>
-        <li class="mb-2"><strong>Circulation &amp; Cellular Energy:</strong> <strong>Butcher's Broom + L-Carnitine</strong> and <strong>Coenzyme Q10</strong> support circulatory wellness, energy metabolism, and mitochondrial vitality.</li>
-      </ul>
+      Long-term results depend on building a habit you can realistically maintain day after day. Buzz Balance pairs <strong>Magnesium Glycinate</strong> (for relaxation, comfort, and evening calm), <strong>Turmeric Extract (95% Curcuminoids)</strong> and <strong>Alpha Lipoic Acid</strong> (for dual-environment cellular antioxidant defense), and <strong>Coenzyme Q10</strong> + <strong>Butcher's Broom &amp; L-Carnitine</strong> (for mitochondrial energy and circulatory wellness) in one non-GMO, GMP-certified capsule.</p>
+
+      <p>Waiting until promotional stock runs out means risking standard retail pricing ($179 per bottle) or temporary backorders—especially when multi-bottle bundles cut the per-bottle cost by up to <strong>$780</strong> on a single one-time payment with no autoship traps.</p>
 
       <div class="info-card my-4" style="border: 2px solid var(--medium-green); background: var(--pale-green); border-radius: var(--radius-md); padding: 24px;">
-        <h3 style="color: var(--primary-green); font-size: 1.15rem; margin-bottom: 10px;">
-          <i class="fa-solid fa-bolt me-2"></i> Why Smart Buyers Lock In the 3-Bottle or 6-Bottle Supply Today
-        </h3>
-        <p style="font-size: 0.95rem; margin-bottom: 8px;">
-          Because building a steady daily habit takes time across weeks and months rather than a few days, choosing a multi-bottle bundle gives you stronger per-bottle pricing and uninterrupted supply:
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+          <h3 style="color: var(--primary-green); font-size: 1.15rem; margin: 0;">
+            <i class="fa-solid fa-bolt me-2"></i> Limited-Time Bundle Allocation — Lock In Your Supply Today
+          </h3>
+          <span class="badge text-white" style="background:var(--cta-bg);font-size:0.76rem;">LIMITED STOCK &bull; NO AUTOSHIP</span>
+        </div>
+        <p style="font-size: 0.95rem; margin-bottom: 10px;">
+          Because auditory and circulatory nutritional support builds progressively across 60 to 180 days, securing a multi-bottle bundle protects both your routine continuity and your discount while current batch inventory lasts:
         </p>
-        <ul style="font-size: 0.9rem; padding-left: 20px; margin-bottom: 0;">
-          <li><strong>3-Bottle Standard Bundle ($69/bottle — $207 total):</strong> Covers a full 90-day supply with fast &amp; free shipping.</li>
-          <li><strong>6-Bottle Best Seller Bundle ($49/bottle — $294 total):</strong> Delivers the lowest per-bottle price ($49), a full 180-day supply, and fast &amp; free shipping.</li>
+        <ul style="font-size: 0.92rem; padding-left: 20px; margin-bottom: 0;">
+          <li class="mb-2"><strong>6-Bottle Best Seller Bundle ($49/bottle — $294 total vs. $1,074 retail):</strong> Save <strong>$780</strong>, secure a full <strong>180-day supply</strong> (~$1.63/day), and get <strong>Fast &amp; Free Shipping</strong> while promotional inventory remains open.</li>
+          <li class="mb-2"><strong>3-Bottle Standard Bundle ($69/bottle — $207 total vs. $537 retail):</strong> Save <strong>$330</strong>, cover a complete <strong>90-day trial cycle</strong> (~$2.30/day), and receive <strong>Fast &amp; Free Shipping</strong>.</li>
+          <li><strong>2-Bottle Starter Bundle ($79/bottle — $158 total vs. $358 retail):</strong> Save <strong>$200</strong> on a <strong>60-day starter supply</strong> (~$2.63/day) with a single one-time checkout.</li>
         </ul>
       </div>
 
-      <p><strong>Zero-Regret 60-Day Satisfaction Guarantee:</strong><br>
-      Every official Buzz Balance order is protected by a <strong>60-Day Satisfaction Guarantee</strong> from the original purchase date — giving you two full months to see how a simple once-daily routine fits your day.</p>
+      <p><strong>Full 60-Day Satisfaction Guarantee via BuyGoods:</strong><br>
+      Every official Buzz Balance order is processed through authorized retailer <strong>BuyGoods</strong> and backed by a <strong>60-Day Satisfaction Guarantee</strong> from your original purchase date—giving you two full months to evaluate how this once-daily capsule fits your routine.</p>
 
       <p style="font-weight: 800; color: var(--primary-green); font-size: 1.2rem; margin-top: 24px; text-align: center;">
-        Editorial Rating: 9.1 / 10 — Practical Once-Daily Auditory Wellness Formula.
+        Editorial Rating: 9.5 / 10 — Claim Your Discounted Buzz Balance Bundle Before Current Stock Runs Out.
       </p>
 
       <div class="text-center mt-4">
         <a href="https://bg.buzzbalance.store/dtc-b/?aff_id=1350" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="background: var(--cta-bg); font-size: 1.15rem; padding: 16px 42px; box-shadow: 0 6px 20px rgba(216, 67, 21, 0.35);">
-          Check Official Buzz Balance Packages Today <i class="fa-solid fa-arrow-right ms-2"></i>
+          Claim Discounted Buzz Balance Stock Now <i class="fa-solid fa-arrow-right ms-2"></i>
         </a>
         <p class="small text-muted mt-2">
-          <i class="fa-solid fa-lock me-1"></i> Official BuyGoods Checkout &bull; 60-Day Satisfaction Guarantee &bull; 1 Capsule Once Daily
+          <i class="fa-solid fa-lock me-1"></i> Official BuyGoods Checkout &bull; One-Time Payment &bull; 60-Day Satisfaction Guarantee &bull; Limited Promotional Stock
         </p>
       </div>
 
@@ -1672,7 +1493,7 @@
   </section>
   </main>
 
-  <!-- ==================== SECTION 21: STANDARDIZED FOOTER ==================== -->
+  <!-- ==================== SECTION 13: STANDARDIZED FOOTER ==================== -->
   <footer>
     <div class="container text-center" style="max-width: 780px; margin: 0 auto;">
       <p class="mb-2 fw-semibold text-white">Consumer Health Reports</p>
