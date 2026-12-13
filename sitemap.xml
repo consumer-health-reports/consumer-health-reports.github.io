@@ -601,4 +601,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 66: SodaPeak -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/sodapeak-review/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
