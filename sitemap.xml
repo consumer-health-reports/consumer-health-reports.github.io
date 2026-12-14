@@ -625,4 +625,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 69: BoosterXT -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/boosterxt-review/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
