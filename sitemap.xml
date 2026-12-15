@@ -33,7 +33,7 @@
 
   <url>
     <loc>https://consumer-health-reports.github.io/best-auditory-wellness-supplements/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -645,6 +645,14 @@
   <!-- Product 71: Clear Crystal Vision -->
   <url>
     <loc>https://consumer-health-reports.github.io/clear-crystal-vision-review/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 72: VertiAid -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/vertiaid-review/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
