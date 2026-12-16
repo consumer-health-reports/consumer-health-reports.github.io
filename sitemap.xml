@@ -664,4 +664,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Product 73: Hartho Male Gummies -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/hartho-male-gummies-review/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
