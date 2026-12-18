@@ -26,7 +26,7 @@
 
   <url>
     <loc>https://consumer-health-reports.github.io/best-male-vitality-supplements/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -676,6 +676,14 @@
   <!-- Product 74: Strong Peak -->
   <url>
     <loc>https://consumer-health-reports.github.io/strong-peak-review/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 75: NeuroZoom -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/neurozoom-review/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
