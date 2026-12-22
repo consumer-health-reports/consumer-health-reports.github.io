@@ -25,7 +25,7 @@
   <link rel="canonical" href="https://consumer-health-reports.github.io/visiumpro-review/">
   
   <!-- LCP Image Preload for Instant Performance -->
-  <link rel="preload" as="image" href="./Robert-henderson.webp">
+  <link rel="preload" as="image" href="./art-01.webp">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
@@ -131,6 +131,73 @@
     .review-header .header-cta:hover {
       background: var(--primary-blue);
       color: #fff;
+    }
+    /* Above-the-Fold Hero Showcase */
+    .hero-product-box {
+      background: linear-gradient(180deg, var(--pale-blue) 0%, #ffffff 100%);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-top: 16px;
+      text-align: center;
+    }
+    .hero-product-img {
+      max-height: 230px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      margin: 0 auto;
+      display: block;
+    }
+    .hero-product-caption {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+      margin-bottom: 0;
+      font-weight: 600;
+    }
+    /* Cluster Hub Link Box */
+    .cluster-hub-box {
+      background: var(--pale-blue);
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--primary-blue);
+      border-radius: var(--radius-md);
+      padding: 15px 20px;
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .cluster-hub-box a {
+      color: var(--primary-blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .cluster-hub-box a:hover {
+      text-decoration: underline;
+    }
+    /* Urgency / Scarcity Strip */
+    .urgency-alert-strip {
+      background: linear-gradient(135deg, var(--primary-blue) 0%, var(--medium-blue) 100%);
+      color: #ffffff;
+      border-left: 5px solid var(--accent-amber);
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+    .urgency-alert-strip .stock-pill {
+      display: inline-block;
+      background: var(--accent-amber);
+      color: #0f2b48;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 6px;
     }
     /* Sections */
     section {
@@ -364,21 +431,46 @@
       .score-circle { width: 90px; height: 90px; }
       .score-circle .big-score { font-size: 2rem; }
       .cta-inline { font-size: 0.9rem; padding: 12px 24px; }
+      .hero-product-img { max-height: 185px; }
     }
   </style>
 
-  <!-- Structured Data: Product & FAQPage -->
+  <!-- Structured Data: BreadcrumbList, Product & FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://consumer-health-reports.github.io/visiumpro-review/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://consumer-health-reports.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Best Vision Supplements (2026)",
+            "item": "https://consumer-health-reports.github.io/best-vision-supplements/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "VisiumPro Review (2026)",
+            "item": "https://consumer-health-reports.github.io/visiumpro-review/"
+          }
+        ]
+      },
       {
         "@type": "Product",
         "@id": "https://consumer-health-reports.github.io/visiumpro-review/#product",
         "name": "VisiumPro",
         "description": "VisiumPro is an advanced vision support formula designed to nutritionally support sharp focus up close and far away, reduce digital eye strain, and protect delicate eye tissue from oxidative stress through a precise blend of Marigold Lutein, Zeaxanthin, Bilberry, and key vitamins.",
         "image": [
-          "https://visiumpro.com/assets/img/art-01.png"
+          "https://consumer-health-reports.github.io/visiumpro-review/art-01.webp"
         ],
         "url": "https://consumer-health-reports.github.io/visiumpro-review/",
         "brand": {
@@ -469,6 +561,46 @@
               "@type": "Answer",
               "text": "Your order is protected by a 60-day, no-questions-asked money-back guarantee from the original purchase date."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Where should I buy VisiumPro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only from the official website. It is not sold in retail stores or on Amazon/eBay, where counterfeit listings lack manufacturer guarantee protection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many capsules are in each bottle and what is the daily dose?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each bottle provides a 30-day supply. Take 1 capsule daily with a full glass of water."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does VisiumPro contain stimulants or allergens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VisiumPro uses natural, non-GMO ingredients manufactured in cGMP-certified US facilities without stimulant crashes, though you should always review the label with a physician if you have allergies or take medications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which package is best for a 90-day or 180-day vision routine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 3-bottle (90-day) and 6-bottle (180-day) bundles align with typical carotenoid accumulation windows and include free US shipping on eligible offers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can VisiumPro replace prescription glasses or treat eye disease?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Dietary supplements do not diagnose, treat, cure, or prevent any eye disease and do not replace corrective lenses or comprehensive eye exams."
+            }
           }
         ]
       }
@@ -502,10 +634,32 @@
       <p style="font-size:1.2rem;color:var(--text-muted);margin-top:12px;">
         I tested VisiumPro for 90 days to see if it really helps with blurry vision, night driving glare, and digital eye strain. Here's my honest, unsponsored experience — the good, the drawbacks, and whether it's worth your money in 2026.
       </p>
-      <p style="font-size:0.85rem;color:var(--text-light-muted);">
-        <i class="fa-solid fa-clock me-1"></i> Last updated: October 2026 &nbsp;|&nbsp; 
+
+      <!-- Above-the-Fold Product Showcase -->
+      <div class="hero-product-box">
+        <a href="http://visiumpro.com/fnn2/dtc-2b?aff_id=5991" target="_self" rel="nofollow sponsored noopener" aria-label="Check official VisiumPro package offer">
+          <img src="./art-01.webp" alt="VisiumPro official vision support bottle" width="320" height="230" loading="eager" fetchpriority="high" class="hero-product-img">
+        </a>
+        <p class="hero-product-caption">
+          VisiumPro &bull; 1 Capsule/Day &bull; 351mg Blend + Lutein, Zeaxanthin &amp; Bilberry &bull; 60-Day Guarantee
+        </p>
+      </div>
+
+      <p style="font-size:0.85rem;color:var(--text-light-muted);margin-top:14px;">
+        <i class="fa-solid fa-clock me-1"></i> Last updated: December 22, 2026 &nbsp;|&nbsp; 
         <i class="fa-solid fa-user-check me-1"></i> Independent review — not paid by the manufacturer
       </p>
+
+      <!-- Cluster Hub Cross-Reference -->
+      <div class="cluster-hub-box">
+        <div class="small" style="color:var(--text-dark);">
+          <i class="fa-solid fa-scale-balanced me-1" style="color:var(--medium-blue);"></i>
+          <strong>Comparing eye formulas?</strong> See how VisiumPro (#2) stacks up against Clear Gaze (#1), Clear Crystal Vision, and iGenics.
+        </div>
+        <a href="/best-vision-supplements/" class="small">
+          Best Vision Supplements (2026) <i class="fa-solid fa-arrow-right ms-1"></i>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -515,7 +669,7 @@
       <h2>Meet the Reviewer: Robert Henderson, 58</h2>
       <div class="row flex-wrap align-items-center g-4">
         <div class="col-md-5 text-center">
-          <img src="./Robert-henderson.webp" alt="Robert Henderson, 58, retired accountant" width="320" height="320" loading="eager" fetchpriority="high" class="img-fluid rounded shadow-sm" style="max-width: 320px; height: auto;">
+          <img src="./Robert-henderson.webp" alt="Robert Henderson, 58, retired accountant" width="320" height="320" loading="lazy" class="img-fluid rounded shadow-sm" style="max-width: 320px; height: auto;">
         </div>
         <div class="col-md-7">
           <p style="font-size:1.05rem;color:var(--text-body);">
@@ -802,7 +956,7 @@
       <div class="row flex-wrap g-4">
         <div class="col-md-6">
           <div class="info-card">
-            <h3 style="font-size:1rem;">Lutein & Zeaxanthin</h3>
+            <h3 style="font-size:1rem;">Lutein &amp; Zeaxanthin</h3>
             <p style="font-size:0.85rem;color:var(--text-muted);">Extracted from Marigold flowers; acts as a natural pigment filter against blue light and oxidative stress in the macula.</p>
           </div>
         </div>
@@ -844,7 +998,7 @@
         </div>
         <div class="col-md-6">
           <div class="info-card">
-            <h3 style="font-size:1rem;">Grape Seed Extract & Saffron</h3>
+            <h3 style="font-size:1rem;">Grape Seed Extract &amp; Saffron</h3>
             <p style="font-size:0.85rem;color:var(--text-muted);">Delivers active polyphenols and carotenoids that round out the formula's comprehensive antioxidant defense system.</p>
           </div>
         </div>
@@ -1089,6 +1243,54 @@
             </div>
           </div>
         </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+              How many capsules are in each bottle and what is the daily dose?
+            </button>
+          </h3>
+          <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Each bottle provides a 30-day supply. Take <strong>1 capsule daily</strong> with a full glass of water.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+              Does VisiumPro contain stimulants or allergens?
+            </button>
+          </h3>
+          <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              VisiumPro uses natural, non-GMO ingredients manufactured in cGMP-certified US facilities without stimulant crashes, though you should always review the label with a physician if you have allergies or take medications.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+              Which package is best for a 90-day or 180-day vision routine?
+            </button>
+          </h3>
+          <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              The <strong>3-bottle (90-day)</strong> and <strong>6-bottle (180-day)</strong> bundles align with typical carotenoid accumulation windows and include free US shipping on eligible offers.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+              Can VisiumPro replace prescription glasses or treat eye disease?
+            </button>
+          </h3>
+          <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              No. Dietary supplements do not diagnose, treat, cure, or prevent any eye disease and do not replace corrective lenses or comprehensive eye exams.
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1097,10 +1299,46 @@
   <section id="verdict" class="bg-tinted">
     <div class="container" style="max-width:780px;">
       <h2>Final Verdict: Is VisiumPro Right for You?</h2>
+
+      <div class="urgency-alert-strip">
+        <span class="stock-pill"><i class="fa-solid fa-fire me-1"></i> Limited Batch Allocation &bull; Promotional Pricing Active</span>
+        <p class="mb-0" style="font-size:0.96rem;color:#ffffff;">
+          <strong>Don't Wait Until Stock Tightens:</strong> Because botanicals like Bilberry, Ginkgo Biloba, and Saffron are produced in small cGMP-certified batches, discounted 3- and 6-bottle allocations and free US shipping offers can rotate without notice.
+        </p>
+      </div>
+
       <p>After 90 days of testing, ingredient analysis, and reviewing user feedback, here is our transparent conclusion:</p>
       <p><strong>VisiumPro is not a miracle cure</strong> for diagnosed eye diseases. However, if you want a well-formulated, research-referenced daily supplement to support visual comfort, reduce digital eye strain, and ease night driving glare, VisiumPro stands out as a highly reliable option.</p>
-      <p>Robert's experience — reduced screen fatigue, clearer close-up reading, and improved night visibility — reflects what verified consumers report. Combined with cGMP manufacturing standards and a 60-day money-back guarantee, it offers excellent value.</p>
-      <p style="font-weight:700;color:var(--primary-blue);">Our rating: 9.4/10 — Recommended for comprehensive vision support.</p>
+      <p>Robert's experience — reduced screen fatigue, clearer close-up reading, and improved night visibility — reflects what verified consumers report. Combined with cGMP manufacturing standards and a 60-day money-back guarantee, it offers strong value while current bundle pricing lasts.</p>
+
+      <div class="info-card my-4" style="border: 2px solid var(--medium-blue); background: var(--pale-blue); border-radius: var(--radius-md); padding: 22px;">
+        <h3 style="color: var(--primary-blue); font-size: 1.1rem; margin-bottom: 8px;">
+          <i class="fa-solid fa-clock me-2" style="color:var(--medium-blue);"></i> Why Locking In a Multi-Bottle Supply Now Makes Sense
+        </h3>
+        <ul style="font-size: 0.92rem; padding-left: 20px; margin-bottom: 0; color: var(--text-body);">
+          <li class="mb-1"><strong>Avoid Mid-Routine Gaps:</strong> Carotenoid accumulation takes 60–90+ days; running out mid-cycle delays steady evaluation.</li>
+          <li class="mb-1"><strong>Protect Discounted Tiers:</strong> 3- and 6-bottle packs lock in lower per-bottle pricing and free US shipping while promotional stock remains.</li>
+          <li class="mb-0"><strong>60-Day Safety Net:</strong> Official orders include a 60-day, no-questions-asked money-back guarantee.</li>
+        </ul>
+      </div>
+
+      <div class="cluster-hub-box my-4">
+        <div class="small" style="color:var(--text-dark);">
+          <i class="fa-solid fa-layer-group me-1" style="color:var(--medium-blue);"></i>
+          <strong>Want a side-by-side look?</strong> Compare VisiumPro against Clear Gaze, Clear Crystal Vision, and iGenics in our <a href="/best-vision-supplements/">2026 Vision Supplements Guide</a>.
+        </div>
+      </div>
+
+      <p style="font-weight:700;color:var(--primary-blue);font-size:1.15rem;text-align:center;">Our rating: 9.4/10 — Recommended for comprehensive vision support.</p>
+
+      <div class="text-center mt-4">
+        <a href="http://visiumpro.com/fnn2/dtc-2b?aff_id=5991" target="_self" class="cta-inline" rel="nofollow sponsored noopener" style="font-size:1.1rem;padding:15px 38px;">
+          Claim Official VisiumPro Discount Before Stock Runs Out <i class="fa-solid fa-arrow-right ms-2"></i>
+        </a>
+        <p class="small text-muted mt-2">
+          <i class="fa-solid fa-lock me-1"></i> Official Website Only &bull; One-Time Purchase &bull; 60-Day Money-Back Guarantee
+        </p>
+      </div>
     </div>
   </section>
 
@@ -1113,6 +1351,7 @@
       </p>
       <div class="mb-3" style="font-size: 0.9rem;">
         <a href="/" class="me-3"><i class="fa-solid fa-house me-1"></i> Home</a>
+        <a href="/best-vision-supplements/" class="me-3"><i class="fa-solid fa-scale-balanced me-1"></i> Best Vision Supplements</a>
         <a href="/about/"><i class="fa-solid fa-circle-info me-1"></i> About Us &amp; Editorial Guidelines</a>
       </div>
       <hr style="border-color: rgba(255,255,255,0.12); margin: 1.5rem 0;">
