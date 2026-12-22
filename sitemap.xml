@@ -45,6 +45,13 @@
     <priority>0.95</priority>
   </url>
 
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-blood-sugar-metabolic-supplements/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
   <!-- Institutional & Legal Pages (EN) -->
   <url>
     <loc>https://consumer-health-reports.github.io/about/</loc>
