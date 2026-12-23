@@ -2,7 +2,782 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
   <url>
+    <loc>https://consumer-health-reports.github.io/</loc><?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Homepage -->
+  <url>
     <loc>https://consumer-health-reports.github.io/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- French Homepage -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Niche Comparison Guides -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-joint-supplements/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-male-vitality-supplements/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-auditory-wellness-supplements/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/buzz-balance-vs-audileaf/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-cognitive-health-supplements/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-blood-sugar-metabolic-supplements/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/best-vision-supplements/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Institutional & Legal Pages (EN) -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/about/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/privacy-policy/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/terms-of-use/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Institutional & Legal Pages (FR) -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/methodologie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/politique-de-confidentialite/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/conditions-d-utilisation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Product 1: HorseFil -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/horsefil-review/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 2: BloodPril -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/bloodpril-review/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 3: Marobrain -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/marobrain-review/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 4: Gelatine Sculpt -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/gelatine-sculpt-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 5: Joint Mend -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/jointmend-review/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 6: Quiet Nerves (Discontinued - Replaced by FlowNerves) -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/quiet-nerves-review/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 7: FlowStrong -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/flow-strong-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 8: Thermo Ignite -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/thermo-ignite-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 9: Glyco Barrier -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/glyco-barrier-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 10: MindWake -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/mind-wake-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 11: Military Honey -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/military-honey-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 12: FloraNew -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/floranew-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 13: ProstaFense -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/prostafense-review/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 14: AudiLeaf -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/audileaf-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 15: Arthryon -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/arthryon-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 16: VisiumPro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/visiumpro-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 17: NervoLyn -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/nervolyn-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 18: Audifort -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/audifort-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 19: BreathEaseX -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/breatheasex-review/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 20: Balmorex Pro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/balmorex-pro-review/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 21: NailsCleanPro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/nailscleanpro-review/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 22: Memocept -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/memocept-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 23: NeuroSalt -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/neurosalt-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 24: Pulmo Balance -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/pulmo-balance-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 25: Alpha Fuel Pro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/alphafuel-pro-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 26: Burntide -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/burntide-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 27: GlucoRecover -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/glucorecover-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 28: ReduBurn -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/reduburn-review/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 29: LipoTrine -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/lipotrine-review/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 30: LipoBliss -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/lipobliss-review/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 31: BakingSlim -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/bakingslim-review/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 32: FlowNerves -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/flow-nerves-review/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 33: Buzz Balance -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/buzz-balance-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 34: Clear Gaze -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/clear-gaze-review/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 35: FemiPro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/femipro-review/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 36: Sanoflex -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/sanoflex-review/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 37: Glyco Harmony -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/glyco-harmony-review/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 38: Alpha Erec -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/alphaerec-review/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 39: DentaVive -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/dentavive-review/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 40: PrimeBiome -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/primebiome-review/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 41: Testosil -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/testosil-review/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 42: Pawbiotix -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/pawbiotix-review/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 43: Vertigenics -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/vertigenics-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 44: Quietum Plus -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/quietum-plus-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 45: Claritox Pro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/claritox-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 46: Phytomem One -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/phytomem-one-review/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 47: Semenax -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/semenax-review/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 48: JointsAid -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/jointsaid-review/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 49: Protoflow -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/protoflow-review/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 50 (FR): Vitaslimex -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/vitaslimex-avis/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 51 (FR): Altuva -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/altuva-avis/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 52 (FR): Nutrivea -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/nutrivea-avis/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 53 (FR): MedicGLP -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/fr/medicglp-avis/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 54: Corivitus -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/corivitus-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 55 (EN/UK): MedicGLP -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/medicglp-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 56: Boost Surge X -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/boost-surge-x-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 57: FemiCore -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/femicore-review/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 58: VigoSurge -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/vigosurge-review/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 59: Livarix -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/livarix-review/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 60: Noxivam -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/noxivam-review/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 61: Sodatide -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/sodatide-review/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 62: EndoPeak -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/endopeak-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 63: Sciatilief -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/sciatilief-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 64: MemoHoney -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/memohoney-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 65: BreathiZen -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/breathizen-review/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 66: SodaPeak -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/sodapeak-review/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 67: Brain Memory Keeper -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/brain-memory-keeper-review/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 68: ColestZen -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/colestzen-review/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 69: BoosterXT -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/boosterxt-review/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 70: MemoVance Pro -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/memovance-pro-review/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 71: Clear Crystal Vision -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/clear-crystal-vision-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 72: VertiAid -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/vertiaid-review/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 73: Hartho Male Gummies -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/hartho-male-gummies-review/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 74: Strong Peak -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/strong-peak-review/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 75: NeuroZoom -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/neurozoom-review/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 76: Honeurix -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/honeurix-review/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 77: MemoVolt -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/memovolt-review/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 78: Memo Defense -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/memo-defense-review/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 79: Vita Rejuve -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/vita-rejuve-review/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 80: Soda Burn -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/soda-burn-review/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 81: Prime Glyco -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/prime-glyco-review/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 82: iGenics -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/igenics-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product 83: RingZen6 -->
+  <url>
+    <loc>https://consumer-health-reports.github.io/ringzen6-review/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
